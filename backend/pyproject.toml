@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "todo-chatbot-backend"
+version = "0.1.0"
+description = "AI Chatbot backend with MCP server and OpenAI Agents"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.109.0",
+    "uvicorn[standard]>=0.27.0",
+    "sqlmodel>=0.0.14",
+    "psycopg[binary]>=3.1.18",
+    "pydantic>=2.5.0",
+    "pydantic-settings>=2.1.0",
+    "pyjwt[crypto]>=2.8.0",
+    "python-dotenv>=1.0.0",
+    # MCP SDK
+    "mcp>=1.0.0",
+    # OpenAI Agents SDK
+    "openai-agents>=0.0.1",
+    "openai>=1.0.0",
+    # PostgreSQL async
+    "asyncpg>=0.29.0",
+    "sqlalchemy[asyncio]>=2.0.25",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]

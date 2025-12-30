@@ -1,0 +1,12 @@
+# Spec-Kit Configuration for Todo App Chatbot
+name: todo-app-chatbot
+version: "3.0"
+structure:
+  specs_dir: specs
+  features_dir: specs/features
+  api_dir: specs/api
+  mcp_tools_dir: specs/mcp-tools
+  database_dir: specs/database
+phases:
+  - name: phase3-chatbot
+    features: [task-crud, ai-chatbot, mcp-tools]
