@@ -6,15 +6,14 @@ const config = {
   title: 'The Evolution of Todo',
   tagline: 'From CLI to AI - A Progressive Development Journey',
   favicon: 'img/favicon.ico',
-  url: 'https://your-github-username.github.io',
-  baseUrl: '/',
-  organizationName: 'your-github-username', // Usually your GitHub org/user name.
-  projectName: 'todo-app-chatbot', // Usually your repo name.
+  url: 'https://maheen939.github.io',
+  baseUrl: '/todo-app-chatbot/',
+  organizationName: 'Maheen939',
+  projectName: 'todo-app-chatbot',
 
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'warn',
 
-  // Even if you don't use internationalization, you can have this section
   presets: [
     [
       'classic',
@@ -22,19 +21,17 @@ const config = {
       ({
         docs: {
           sidebarPath: './sidebars.js',
-          // point to the markdown files in docs folder
-          docItemComponent: "@theme/ApiItem", // Derived from docusaurus-theme-openapi-docs
         },
         theme: {
           customCss: './src/css/custom.css',
         },
       }),
+    ],
   ],
 
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
-      // Replace with your project's social card
       image: 'img/todo-evolution.png',
       navbar: {
         title: 'The Evolution of Todo',
@@ -50,7 +47,7 @@ const config = {
             label: 'Documentation',
           },
           {
-            href: 'https://github.com/your-github-username/todo-app-chatbot',
+            href: 'https://github.com/Maheen939/todo-app-chatbot',
             label: 'GitHub',
             position: 'right',
           },
